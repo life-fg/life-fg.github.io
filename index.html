@@ -8,78 +8,77 @@
 <meta property="og:title" content="LIFE-FG 2027 · Lifelong Face and Gesture Models">
 <meta property="og:description" content="1st Workshop on Lifelong Face and Gesture Models: Updating Deployed Systems. Held with IEEE FG 2027 in Marrakesh, Morocco.">
 <meta property="og:type" content="website">
+<script>document.documentElement.classList.add('js')</script>
 <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Inter+Tight:wght@500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/css/style.css">
+<script src="assets/js/main.js" defer></script>
 </head>
 <body>
 
 <header class="site-header">
   <div class="wrap">
-    <a class="brand" href="#top" aria-label="LIFE-FG home">
+    <a class="brand" href="index.html" aria-label="LIFE-FG home">
       <svg aria-hidden="true" width="32" height="32" viewBox="0 0 32 32" fill="none" stroke-linecap="round"><circle cx="14.5" cy="16.4" r="5.6" stroke="#A1A1AA" stroke-width="1.6" stroke-dasharray="30 5.19" transform="rotate(-60 14.5 16.4)"/><circle cx="15.1" cy="15.7" r="9" stroke="#52525B" stroke-width="1.8" stroke-dasharray="49 7.55" transform="rotate(40 15.1 15.7)"/><circle cx="15.8" cy="14.9" r="12.6" stroke="#0A0A0B" stroke-width="2.2" stroke-dasharray="70 9.17" transform="rotate(150 15.8 14.9)"/><circle cx="14" cy="17" r="2.4" fill="#0A0A0B"/></svg>
       <span>LIFE<span class="fg">·FG</span></span>
     </a>
     <nav class="nav" aria-label="Main">
-      <a href="#about">About</a>
-      <a href="#topics">Topics</a>
-      <a href="#dates">Dates</a>
-      <a href="#program">Program</a>
-      <a href="#speakers">Speakers</a>
-      <a href="#cfp">Call for papers</a>
-      <a href="#organizers">Organizers</a>
-      <a class="btn btn-primary btn-sm" href="#cfp">Submit a paper</a>
+      <a href="index.html" aria-current="page">Home</a>
+      <a href="call-for-papers.html">Call for papers</a>
+      <a href="program.html">Program</a>
+      <a href="organizers.html">Organizers</a>
+      <a class="btn btn-primary btn-sm" href="call-for-papers.html#submission">Submit a paper</a>
     </nav>
   </div>
 </header>
 
 <main>
 
-<!-- ============ HERO ============ -->
-<section id="top" class="hero">
+<section class="hero">
   <div class="dots" aria-hidden="true"></div>
-  <div class="wrap hero-inner">
-    <a class="pill" href="#cfp">
+  <div class="wrap hero-inner" data-stagger>
+    <a class="pill" href="call-for-papers.html">
       IEEE FG 2027 Workshop · Marrakesh, Morocco · April 2027
       <span class="pill-tag">Call for papers →</span>
     </a>
     <h1>Lifelong Face and Gesture Models</h1>
     <p class="subtitle">Updating Deployed Systems</p>
-    <p class="lead">The 1st LIFE-FG workshop is a half-day event on how to update a deployed face or gesture model, and on what that update means for the system around it: stored templates, identities and personalizations learned so far, and obligations such as erasure.</p>
+    <p class="lead">How can a deployed face or gesture model be updated without retraining from scratch or re-enrolling users, while preserving what the system already provides?</p>
     <div class="hero-ctas">
-      <a class="btn btn-primary" href="#cfp">Submit a paper</a>
-      <a class="btn btn-ghost" href="#topics">Explore topics</a>
+      <a class="btn btn-primary" href="call-for-papers.html">Call for papers</a>
+      <a class="btn btn-ghost" href="program.html">See the program</a>
     </div>
 
-    <div class="demo" aria-hidden="true">
-      <div class="demo-bar">
-        <span>deployed system</span>
-        <span>stored templates · unchanged</span>
-      </div>
-      <div class="demo-grid">
-        <div class="demo-card">
-          <span class="tag">MODEL v1</span>
-          <svg viewBox="0 0 200 110"><g fill="#A1A1AA"><circle cx="40" cy="30" r="4"/><circle cx="58" cy="44" r="4"/><circle cx="34" cy="52" r="4"/><circle cx="120" cy="26" r="4"/><circle cx="138" cy="40" r="4"/><circle cx="114" cy="46" r="4"/><circle cx="86" cy="82" r="4"/><circle cx="104" cy="90" r="4"/><circle cx="80" cy="96" r="4"/><circle cx="160" cy="80" r="4"/><circle cx="172" cy="94" r="4"/></g></svg>
-          <span class="cap">Enrolled identities, stored templates</span>
+    <div class="demo-stage" aria-hidden="true">
+      <div class="demo">
+        <div class="demo-bar">
+          <span>deployed system</span>
+          <span>stored templates · unchanged</span>
         </div>
-        <div class="demo-card">
-          <span class="tag">MODEL v2</span>
-          <svg viewBox="0 0 200 110"><g fill="#A1A1AA"><circle cx="40" cy="30" r="4"/><circle cx="58" cy="44" r="4"/><circle cx="34" cy="52" r="4"/><circle cx="120" cy="26" r="4"/><circle cx="138" cy="40" r="4"/><circle cx="114" cy="46" r="4"/><circle cx="86" cy="82" r="4"/><circle cx="104" cy="90" r="4"/><circle cx="80" cy="96" r="4"/><circle cx="160" cy="80" r="4"/><circle cx="172" cy="94" r="4"/></g><g fill="#52525B"><circle cx="46" cy="38" r="4"/><circle cx="126" cy="34" r="4"/><circle cx="92" cy="88" r="4"/><circle cx="166" cy="86" r="4"/></g></svg>
-          <span class="cap">New users, gestures and devices</span>
-        </div>
-        <div class="demo-card is-current">
-          <span class="tag">MODEL v3</span>
-          <svg viewBox="0 0 200 110"><g fill="#A1A1AA"><circle cx="40" cy="30" r="4"/><circle cx="58" cy="44" r="4"/><circle cx="34" cy="52" r="4"/><circle cx="120" cy="26" r="4"/><circle cx="138" cy="40" r="4"/><circle cx="114" cy="46" r="4"/><circle cx="86" cy="82" r="4"/><circle cx="104" cy="90" r="4"/><circle cx="80" cy="96" r="4"/><circle cx="160" cy="80" r="4"/><circle cx="172" cy="94" r="4"/></g><g fill="#0A0A0B"><circle cx="44" cy="36" r="4"/><circle cx="52" cy="50" r="4"/><circle cx="124" cy="32" r="4"/><circle cx="132" cy="46" r="4"/><circle cx="90" cy="86" r="4"/><circle cx="98" cy="96" r="4"/><circle cx="164" cy="84" r="4"/></g><g fill="none" stroke="#0A0A0B" stroke-width="1" stroke-dasharray="3 3"><circle cx="46" cy="42" r="20"/><circle cx="126" cy="36" r="20"/><circle cx="92" cy="89" r="17"/><circle cx="166" cy="87" r="15"/></g></svg>
-          <span class="cap">Still compatible with the stored templates?</span>
+        <div class="demo-grid">
+          <div class="demo-card">
+            <span class="tag">MODEL v1</span>
+            <svg viewBox="0 0 200 110"><g fill="#A1A1AA"><circle cx="40" cy="30" r="4"/><circle cx="58" cy="44" r="4"/><circle cx="34" cy="52" r="4"/><circle cx="120" cy="26" r="4"/><circle cx="138" cy="40" r="4"/><circle cx="114" cy="46" r="4"/><circle cx="86" cy="82" r="4"/><circle cx="104" cy="90" r="4"/><circle cx="80" cy="96" r="4"/><circle cx="160" cy="80" r="4"/><circle cx="172" cy="94" r="4"/></g></svg>
+            <span class="cap">Enrolled identities, stored templates</span>
+          </div>
+          <div class="demo-card">
+            <span class="tag">MODEL v2</span>
+            <svg viewBox="0 0 200 110"><g fill="#A1A1AA"><circle cx="40" cy="30" r="4"/><circle cx="58" cy="44" r="4"/><circle cx="34" cy="52" r="4"/><circle cx="120" cy="26" r="4"/><circle cx="138" cy="40" r="4"/><circle cx="114" cy="46" r="4"/><circle cx="86" cy="82" r="4"/><circle cx="104" cy="90" r="4"/><circle cx="80" cy="96" r="4"/><circle cx="160" cy="80" r="4"/><circle cx="172" cy="94" r="4"/></g><g class="pop pop-v2" fill="#52525B"><circle cx="46" cy="38" r="4"/><circle cx="126" cy="34" r="4"/><circle cx="92" cy="88" r="4"/><circle cx="166" cy="86" r="4"/></g></svg>
+            <span class="cap">New users, gestures and devices</span>
+          </div>
+          <div class="demo-card is-current">
+            <span class="tag">MODEL v3</span>
+            <svg viewBox="0 0 200 110"><g fill="#A1A1AA"><circle cx="40" cy="30" r="4"/><circle cx="58" cy="44" r="4"/><circle cx="34" cy="52" r="4"/><circle cx="120" cy="26" r="4"/><circle cx="138" cy="40" r="4"/><circle cx="114" cy="46" r="4"/><circle cx="86" cy="82" r="4"/><circle cx="104" cy="90" r="4"/><circle cx="80" cy="96" r="4"/><circle cx="160" cy="80" r="4"/><circle cx="172" cy="94" r="4"/></g><g class="pop pop-v3" fill="#0A0A0B"><circle cx="44" cy="36" r="4"/><circle cx="52" cy="50" r="4"/><circle cx="124" cy="32" r="4"/><circle cx="132" cy="46" r="4"/><circle cx="90" cy="86" r="4"/><circle cx="98" cy="96" r="4"/><circle cx="164" cy="84" r="4"/></g><g class="ring" fill="none" stroke="#0A0A0B" stroke-width="1" stroke-dasharray="3 3"><circle cx="46" cy="42" r="20"/><circle cx="126" cy="36" r="20"/><circle cx="92" cy="89" r="17"/><circle cx="166" cy="87" r="15"/></g></svg>
+            <span class="cap">Still compatible with the stored templates?</span>
+          </div>
         </div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ============ ORGANIZED BY ============ -->
 <section class="strip" aria-label="Organizing institutions">
   <div class="wrap">
     <span class="label">Organized by</span>
@@ -90,311 +89,128 @@
   </div>
 </section>
 
-<!-- ============ ABOUT ============ -->
-<section id="about">
+<!-- About -->
+<section>
   <div class="wrap section">
-    <div class="section-head">
+    <div class="section-head" data-reveal>
       <span class="eyebrow">WHY THIS WORKSHOP</span>
       <h2 class="h2">Models change. Deployed systems have to keep working.</h2>
-      <p class="lead">Face and gesture recognition models become outdated after deployment: better backbones are released, new identities and gestures must be recognized, and devices and acquisition conditions change. Yet an update cannot simply restart from scratch: the original training data are often unavailable, raw biometric samples are not retained, and enrolled users cannot be asked to provide new samples after every update.</p>
+      <p class="lead">Better backbones are released, new identities and gestures must be recognized, devices change. Yet training data are often gone, raw biometric samples are not retained, and users cannot re-enroll after every update. An update has three consequences:</p>
     </div>
-
-    <div class="question">
-      <span class="eyebrow">CENTRAL RESEARCH QUESTION</span>
-      <p>How can a deployed face or gesture model be updated when it becomes outdated, without retraining from scratch or re-enrolling users, while preserving what the deployed system already provides?</p>
-    </div>
-
-    <div class="section-head">
-      <span class="eyebrow">CONSEQUENCES OF AN UPDATE</span>
-      <h3 class="h2" style="font-size: clamp(24px, 2.6vw, 32px)">An update acts on a running system.</h3>
-    </div>
-    <div class="cards-3">
+    <div class="cards-3" data-stagger>
       <article class="card">
         <span class="num">01</span>
-        <h3>Stored references must remain usable</h3>
-        <p>A new face model must remain compatible with the templates extracted by the previous one, and must not fail on identities that were correctly recognized before.</p>
+        <h3>Stored templates must remain usable</h3>
+        <p>The new model must stay compatible with templates from the old one, and not fail on identities recognized before.</p>
       </article>
       <article class="card">
         <span class="num">02</span>
-        <h3>The past must be retained without its data</h3>
-        <p>Identities, gestures and personalizations learned so far must be preserved, although the corresponding data are no longer available.</p>
+        <h3>The past must be kept without its data</h3>
+        <p>Identities, gestures and personalizations learned so far must survive, even though their data are gone.</p>
       </article>
       <article class="card">
         <span class="num">03</span>
-        <h3>Previous obligations must continue to hold</h3>
-        <p>If a user has requested the erasure of their data, their contribution must be removed without the original data, and must not be reintroduced by a later update, for instance when the new model is aligned with, or distilled from, a model that precedes the erasure.</p>
+        <h3>Obligations must keep holding</h3>
+        <p>An erased user must stay erased, even when the new model is distilled from one that precedes the erasure.</p>
       </article>
     </div>
-
-    <div class="scenario">
-      <div>
-        <span class="eyebrow">ILLUSTRATIVE SCENARIO</span>
-        <h3>A vehicle shared by several drivers.</h3>
-      </div>
-      <div>
-        <p>The vehicle recognizes each enrolled driver by face to load a personal profile, and accepts hand gestures personalized on the device to each driver. An improved model is periodically deployed through a remote software update.</p>
-        <p>Since raw images are not stored in the vehicle and drivers cannot be asked for new face samples, <strong>the new face model must remain compatible with the stored templates</strong>, and <strong>the new gesture model must preserve the existing personalizations</strong>. If one driver previously requested the erasure of their data, <strong>the update must not reintroduce what was removed</strong>.</p>
-        <p>Each step may be correct in isolation, yet the sequence of updates can invalidate a property that held before it: the sequence, and not only each update, must be evaluated.</p>
-      </div>
-    </div>
-
-    <div class="split">
-      <div class="section-head">
-        <span class="eyebrow">WHY FACE AND GESTURE</span>
-        <h3 class="h2" style="font-size: clamp(24px, 2.6vw, 32px)">Biometric data change the rules of an update.</h3>
-      </div>
-      <div>
-        <p>Under the GDPR, biometric data processed to uniquely identify a person are a special category of personal data (Art. 9), subject to a conditional right to erasure (Art. 17) and to data minimization and storage limitation (Art. 5), which discourage retaining raw samples for re-training; the EU AI Act adds specific obligations for several categories of biometric systems. Gesture systems are not exempt: in virtual reality, head and hand motion alone has been used to identify individual users among more than 50,000.</p>
-        <p>In face and gesture systems the unit of interest is an identity rather than a class or a sample, and the system keeps stored references (templates and personalizations) that outlive the model that produced them. Backward-compatible representations, data-free continual learning, continuous adaptation and unlearning without the training data have each been studied, but mostly in isolation and on generic benchmarks. How these consequences interact across successive model versions remains largely open.</p>
-      </div>
-    </div>
   </div>
 </section>
 
-<!-- ============ TOPICS ============ -->
-<section id="topics" class="section-alt">
+<!-- Topics -->
+<section class="section-alt">
   <div class="wrap section">
-    <div class="section-head">
-      <span class="eyebrow">TOPICS</span>
-      <h2 class="h2">What we want to discuss</h2>
-      <p class="lead">All topics address the update of a deployed face or gesture model and its consequences. Topics include, but are not limited to:</p>
+    <div class="head-row" data-reveal>
+      <div class="section-head">
+        <span class="eyebrow">TOPICS</span>
+        <h2 class="h2">What we want to discuss</h2>
+      </div>
+      <a class="link-arrow" href="call-for-papers.html#topics">Full topic descriptions <span>→</span></a>
     </div>
-    <div class="topic-grid">
-      <div class="topic">
+    <div class="topic-tiles" data-stagger>
+      <a class="tile" href="call-for-papers.html#topics">
         <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#0A0A0B" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h11"/><path d="M12 4l3 3-3 3"/><path d="M20 17H9"/><path d="M12 14l-3 3 3 3"/></svg>
         <h3>Updating without re-enrollment</h3>
-        <p>Backward-compatible representations; model replacement without re-enrollment or re-indexing; regression on previously recognized identities and gestures.</p>
-      </div>
-      <div class="topic">
+      </a>
+      <a class="tile" href="call-for-papers.html#topics">
         <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#0A0A0B" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 0 1 15.5-6.2"/><path d="M19 3v4h-4"/><path d="M21 12a9 9 0 0 1-15.5 6.2"/><path d="M5 21v-4h4"/></svg>
         <h3>Updating without past data</h3>
-        <p>Data-free continual learning of new identities, gestures and attack types; adaptation to new users, devices and conditions, including on-device updates where raw data are not retained.</p>
-      </div>
-      <div class="topic">
+      </a>
+      <a class="tile" href="call-for-papers.html#topics">
         <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#0A0A0B" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16"/><path d="M10 11v6"/><path d="M14 11v6"/><path d="M6 7l1 13h10l1-13"/><path d="M9 7V4h6v3"/></svg>
         <h3>Erasure across updates</h3>
-        <p>Removing a user's contribution without the original data; ensuring that removed information is not reintroduced by later updates.</p>
-      </div>
-      <div class="topic">
+      </a>
+      <a class="tile" href="call-for-papers.html#topics">
         <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#0A0A0B" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>
         <h3>Template protection across updates</h3>
-        <p>Revocability of stored templates under compatible model updates.</p>
-      </div>
-      <div class="topic">
+      </a>
+      <a class="tile" href="call-for-papers.html#topics">
         <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#0A0A0B" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8"/><path d="M3 21h18"/></svg>
         <h3>Evaluating updates</h3>
-        <p>Benchmarks and protocols over sequences of updates; privacy and regulatory requirements that updated systems must continue to satisfy.</p>
-      </div>
-      <div class="topic note">
-        <p>Contributions on a single topic are as welcome as contributions spanning several.</p>
-        <a href="#cfp" style="font-weight: 500">Read the call for papers →</a>
-      </div>
+      </a>
     </div>
   </div>
 </section>
 
-<!-- ============ DATES ============ -->
-<section id="dates">
-  <div class="wrap section" style="gap: 40px">
-    <div class="head-row">
+<!-- Dates -->
+<section>
+  <div class="wrap section">
+    <div class="head-row" data-reveal>
       <div class="section-head">
         <span class="eyebrow">KEY DATES</span>
         <h2 class="h2">Timeline</h2>
       </div>
-      <p class="muted" style="font-size: 15px">Aligned with the IEEE FG 2027 workshop deadlines</p>
+      <a class="link-arrow" href="call-for-papers.html#dates">All dates <span>→</span></a>
     </div>
-    <div class="date-grid">
-      <div class="date">
-        <span class="k">Paper submission</span>
-        <span class="v">11 January 2027</span>
-      </div>
-      <div class="date">
-        <span class="k">Paper notification</span>
-        <span class="v">12 February 2027</span>
-        <span class="s">Review period 12 Jan – 5 Feb</span>
-      </div>
-      <div class="date">
-        <span class="k">Camera-ready</span>
-        <span class="v">26 February 2027</span>
-        <span class="s">Author registration same day</span>
-      </div>
-      <div class="date is-main">
-        <span class="k">Workshop · Marrakesh</span>
-        <span class="v">26 or 30 April 2027</span>
-        <span class="s">Exact day to be confirmed</span>
-      </div>
+    <div class="date-grid" data-stagger>
+      <div class="date"><span class="k">Paper submission</span><span class="v">11 January 2027</span></div>
+      <div class="date"><span class="k">Notification</span><span class="v">12 February 2027</span></div>
+      <div class="date"><span class="k">Camera-ready</span><span class="v">26 February 2027</span></div>
+      <div class="date is-main"><span class="k">Workshop · Marrakesh</span><span class="v">26 or 30 April 2027</span><span class="s">Exact day to be confirmed</span></div>
     </div>
   </div>
 </section>
 
-<!-- ============ PROGRAM ============ -->
-<section id="program" class="section-alt">
-  <div class="wrap section" style="gap: 40px">
-    <div class="head-row">
+<!-- Speakers -->
+<section class="section-alt">
+  <div class="wrap section">
+    <div class="head-row" data-reveal>
       <div class="section-head">
-        <span class="eyebrow">PROGRAM</span>
-        <h2 class="h2">Half-day, about 3h50</h2>
+        <span class="eyebrow">INVITED SPEAKERS</span>
+        <h2 class="h2">Talks</h2>
       </div>
-      <p class="muted" style="font-size: 15px">Tentative schedule</p>
+      <a class="link-arrow" href="program.html#speakers">Program and talks <span>→</span></a>
     </div>
-    <div class="program">
-      <div class="slot">
-        <span class="dur">10 min</span>
-        <span class="what">Opening</span>
-        <span class="who">N. Biondi</span>
-      </div>
-      <div class="slot">
-        <span class="dur">40 min</span>
-        <span class="what">Invited talk I<span>30 min talk + 10 min questions</span></span>
-        <span class="who"></span>
-      </div>
-      <div class="slot">
-        <span class="dur">40 min</span>
-        <span class="what">Orals I<span>Two papers, 15 min + 5 min questions each</span></span>
-        <span class="who"></span>
-      </div>
-      <div class="slot is-break">
-        <span class="dur">30 min</span>
-        <span class="what">Coffee break &amp; posters<span>Poster session for the other accepted papers</span></span>
-        <span class="who"></span>
-      </div>
-      <div class="slot">
-        <span class="dur">40 min</span>
-        <span class="what">Invited talk II<span>30 min talk + 10 min questions</span></span>
-        <span class="who"></span>
-      </div>
-      <div class="slot">
-        <span class="dur">40 min</span>
-        <span class="what">Orals II<span>Two papers, 15 min + 5 min questions each</span></span>
-        <span class="who"></span>
-      </div>
-      <div class="slot">
-        <span class="dur">30 min</span>
-        <span class="what">Open discussion &amp; closing<span>The consequences of updating deployed systems, such as compatibility versus revocability</span></span>
-        <span class="who">All</span>
-      </div>
+    <div class="speaker-grid" data-stagger>
+      <a class="speaker" href="program.html#speakers">
+        <div class="person">
+          <div class="avatar" aria-hidden="true">AS</div>
+          <div><span class="name">Albert Ali Salah</span><span class="aff">Utrecht University</span></div>
+        </div>
+        <span class="talk"><em>Privacy-aware and continuous monitoring of humans</em> <span class="muted">(tentative title)</span></span>
+      </a>
+      <a class="speaker" href="program.html#speakers">
+        <div class="person">
+          <div class="avatar" aria-hidden="true">RA</div>
+          <div><span class="name">Rahaf Aljundi</span><span class="aff">Toyota Motor Europe</span></div>
+        </div>
+        <span class="talk muted">Talk title to be announced</span>
+      </a>
     </div>
   </div>
 </section>
 
-<!-- ============ SPEAKERS ============ -->
-<section id="speakers">
-  <div class="wrap section" style="gap: 40px">
-    <div class="section-head">
-      <span class="eyebrow">INVITED SPEAKERS</span>
-      <h2 class="h2">Talks</h2>
-      <p class="lead">Two talks cover the two sides of the central question: how deployed models can be updated continually, and which privacy and regulatory requirements a system that analyzes humans must continue to satisfy as it changes over time.</p>
-    </div>
-    <div class="speaker-grid">
-      <article class="speaker">
-        <div class="ph" aria-hidden="true">AS</div>
-        <div class="body">
-          <span class="name">Albert Ali Salah</span>
-          <span class="aff">Utrecht University, the Netherlands</span>
-          <span class="talk"><em>Privacy-aware and continuous monitoring of humans</em> <span class="muted">(tentative title)</span></span>
-          <p class="bio">Professor and chair of Social and Affective Computing at Utrecht University. His research uses pattern recognition and machine learning for the computer analysis of human behavior. He serves on the Steering Committee of IEEE FG and the Advisory Committee of ACM ICMI.</p>
-        </div>
-      </article>
-      <article class="speaker">
-        <div class="ph" aria-hidden="true">RA</div>
-        <div class="body">
-          <span class="name">Rahaf Aljundi</span>
-          <span class="aff">Toyota Motor Europe</span>
-          <span class="talk muted">Talk title to be announced</span>
-          <p class="bio">Senior Researcher at Toyota Motor Europe, working on continual learning, including Memory Aware Synapses and a survey of continual learning for classification. Perspective: continual updating and adaptation of deployed models in industry.</p>
-        </div>
-      </article>
-    </div>
-  </div>
-</section>
-
-<!-- ============ CALL FOR PAPERS ============ -->
-<section id="cfp" class="section-alt">
-  <div class="wrap section" style="gap: 40px">
-    <div class="section-head">
-      <span class="eyebrow">CALL FOR PAPERS</span>
-      <h2 class="h2">Submission and review</h2>
-      <p class="lead">We welcome methods that address the consequences of updating a deployed face or gesture model, as well as protocols that evaluate a system along a sequence of updates.</p>
-    </div>
-    <div class="cfp-grid">
-      <article class="card">
-        <span class="num">FORMAT</span>
-        <h3>Archival papers</h3>
-        <ul>
-          <li><strong>Long papers:</strong> up to 8 pages, excluding references.</li>
-          <li><strong>Short papers:</strong> 4 pages plus 1 page of references.</li>
-          <li>FG IEEE conference template.</li>
-          <li>Accepted and presented papers are submitted for inclusion in IEEE Xplore with the FG 2027 workshop proceedings.</li>
-        </ul>
-      </article>
-      <article class="card">
-        <span class="num">REVIEW</span>
-        <h3>Double-blind, on Microsoft CMT</h3>
-        <ul>
-          <li>Open call, double-blind review.</li>
-          <li>At least three reviews per paper from Program Committee members external to the organizing team.</li>
-          <li>Conflicts of interest are declared in CMT and respected in the assignment.</li>
-          <li>Four papers will be presented as orals, the others as posters.</li>
-        </ul>
-      </article>
-      <article class="card">
-        <span class="num">NON-ARCHIVAL</span>
-        <h3>Recently published work</h3>
-        <ul>
-          <li>Work recently published at other venues can be submitted to a non-archival track.</li>
-          <li>Submissions are checked for fit with the topics and presented as posters.</li>
-          <li>Not included in the proceedings.</li>
-        </ul>
-      </article>
-    </div>
-
-    <div class="cta">
+<section>
+  <div class="wrap section">
+    <div class="cta dark" data-reveal>
       <div class="txt">
         <h2>Working on model updates?</h2>
-        <p>Submit your paper to LIFE-FG by 11 January 2027. The CMT submission link will be posted here when submissions open.</p>
+        <p>Long and short papers, plus a non-archival track for recently published work. Deadline 11 January 2027.</p>
       </div>
       <div class="btns">
-        <a class="btn btn-primary" href="mailto:niccolo.biondi@unitn.it?subject=LIFE-FG%202027">Contact the organizers</a>
-        <a class="btn btn-ghost" href="#dates">See dates</a>
+        <a class="btn btn-primary" href="call-for-papers.html#submission">How to submit</a>
+        <a class="btn btn-ghost" href="organizers.html#contact">Contact us</a>
       </div>
-    </div>
-  </div>
-</section>
-
-<!-- ============ ORGANIZERS ============ -->
-<section id="organizers">
-  <div class="wrap section" style="gap: 32px">
-    <div class="section-head">
-      <span class="eyebrow">ORGANIZERS</span>
-      <h2 class="h2">The team</h2>
-      <p class="lead">Complementary expertise on the update of deployed models: backward-compatible representation learning, domain adaptation and machine unlearning.</p>
-    </div>
-    <div class="org-grid">
-      <article class="org">
-        <div class="org-head">
-          <div class="avatar"><img src="assets/img/organizers/biondi.jpg" alt="Niccolò Biondi" width="64" height="64" loading="lazy"></div>
-          <div><span class="name">Niccolò Biondi</span><span class="aff">University of Trento · lead organizer</span></div>
-        </div>
-        <p>Assistant Professor in the MHUG lab. Works on backward-compatible and stationary representations that allow model updates in large-scale retrieval systems without re-indexing the database, and on applied biometrics.</p>
-      </article>
-      <article class="org">
-        <div class="org-head">
-          <div class="avatar"><img src="assets/img/organizers/ricci.jpg" alt="Simone Ricci" width="64" height="64" loading="lazy"></div>
-          <div><span class="name">Simone Ricci</span><span class="aff">University of Florence</span></div>
-        </div>
-        <p>Postdoctoral Researcher at MICC. Works on backward compatibility: updating a deployed model without invalidating the representations it has already produced, avoiding re-indexing and regressions in classification.</p>
-      </article>
-      <article class="org">
-        <div class="org-head">
-          <div class="avatar"><img src="assets/img/organizers/mancini.jpg" alt="Massimiliano Mancini" width="64" height="64" loading="lazy"></div>
-          <div><span class="name">Massimiliano Mancini</span><span class="aff">University of Trento</span></div>
-        </div>
-        <p>Assistant Professor at DISI. Works on safety and trustworthiness of multimodal foundation models, and on visual systems that adapt to new scenarios and unlearn information, including identity unlearning without the training data.</p>
-      </article>
-    </div>
-    <div class="pc">
-      <h3>Program Committee</h3>
-      <p>About 20 reviewers external to the organizing team, with expertise across the workshop topics, from institutions including the Computer Vision Center (Spain), the University of Trento, the University of Siena and the University of Florence. Names will be listed here.</p>
     </div>
   </div>
 </section>
@@ -408,10 +224,9 @@
       <span>Held with IEEE FG 2027 · 26–30 April 2027 · Marrakesh, Morocco</span>
     </div>
     <nav class="foot-links" aria-label="Footer">
-      <a href="#topics">Topics</a>
-      <a href="#dates">Dates</a>
-      <a href="#program">Program</a>
-      <a href="#cfp">Call for papers</a>
+      <a href="call-for-papers.html">Call for papers</a>
+      <a href="program.html">Program</a>
+      <a href="organizers.html">Organizers</a>
       <a class="mail" href="mailto:niccolo.biondi@unitn.it">niccolo.biondi@unitn.it</a>
     </nav>
   </div>

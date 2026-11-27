@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Call for papers · LIFE-FG 2027</title>
+<meta name="description" content="Call for papers of LIFE-FG 2027, the 1st Workshop on Lifelong Face and Gesture Models at IEEE FG 2027: topics, important dates, submission format and review.">
+<script>document.documentElement.classList.add('js')</script>
+<link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Inter+Tight:wght@500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+<script src="assets/js/main.js" defer></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="LIFE-FG home">
+      <svg aria-hidden="true" width="32" height="32" viewBox="0 0 32 32" fill="none" stroke-linecap="round"><circle cx="14.5" cy="16.4" r="5.6" stroke="#A1A1AA" stroke-width="1.6" stroke-dasharray="30 5.19" transform="rotate(-60 14.5 16.4)"/><circle cx="15.1" cy="15.7" r="9" stroke="#52525B" stroke-width="1.8" stroke-dasharray="49 7.55" transform="rotate(40 15.1 15.7)"/><circle cx="15.8" cy="14.9" r="12.6" stroke="#0A0A0B" stroke-width="2.2" stroke-dasharray="70 9.17" transform="rotate(150 15.8 14.9)"/><circle cx="14" cy="17" r="2.4" fill="#0A0A0B"/></svg>
+      <span>LIFE<span class="fg">·FG</span></span>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="call-for-papers.html" aria-current="page">Call for papers</a>
+      <a href="program.html">Program</a>
+      <a href="organizers.html">Organizers</a>
+      <a class="btn btn-primary btn-sm" href="#submission">Submit a paper</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<section class="page-hero">
+  <div class="dots" aria-hidden="true"></div>
+  <div class="wrap" data-stagger>
+    <span class="eyebrow">CALL FOR PAPERS</span>
+    <h1>Call for papers</h1>
+    <p class="lead">We welcome methods that address the consequences of updating a deployed face or gesture model, and protocols that evaluate a system along a sequence of updates.</p>
+    <nav class="jump" aria-label="On this page">
+      <a href="#topics">Topics</a>
+      <a href="#dates">Important dates</a>
+      <a href="#submission">Submission</a>
+      <a href="#review">Review</a>
+    </nav>
+  </div>
+</section>
+
+<!-- Topics -->
+<section id="topics">
+  <div class="wrap section" style="padding-top: 48px">
+    <div class="section-head" data-reveal>
+      <span class="eyebrow">TOPICS</span>
+      <h2 class="h2">Topics of interest</h2>
+      <p class="lead">All topics address the update of a deployed face or gesture model and its consequences. Contributions on a single topic are as welcome as contributions spanning several. Topics include, but are not limited to:</p>
+    </div>
+    <div class="topic-list" data-stagger>
+      <div class="topic-row">
+        <span class="ico"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0A0A0B" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h11"/><path d="M12 4l3 3-3 3"/><path d="M20 17H9"/><path d="M12 14l-3 3 3 3"/></svg></span>
+        <h3>Updating without re-enrollment</h3>
+        <p>Backward-compatible representations; model replacement without re-enrollment or re-indexing; regression on previously recognized identities and gestures.</p>
+      </div>
+      <div class="topic-row">
+        <span class="ico"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0A0A0B" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 0 1 15.5-6.2"/><path d="M19 3v4h-4"/><path d="M21 12a9 9 0 0 1-15.5 6.2"/><path d="M5 21v-4h4"/></svg></span>
+        <h3>Updating without past data</h3>
+        <p>Data-free continual learning of new identities, gestures and attack types; adaptation to new users, devices and conditions, including on-device updates where raw data are not retained.</p>
+      </div>
+      <div class="topic-row">
+        <span class="ico"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0A0A0B" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16"/><path d="M10 11v6"/><path d="M14 11v6"/><path d="M6 7l1 13h10l1-13"/><path d="M9 7V4h6v3"/></svg></span>
+        <h3>Erasure across updates</h3>
+        <p>Removing a user's contribution without the original data; ensuring that removed information is not reintroduced by later updates.</p>
+      </div>
+      <div class="topic-row">
+        <span class="ico"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0A0A0B" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></span>
+        <h3>Template protection across updates</h3>
+        <p>Revocability of stored templates under compatible model updates.</p>
+      </div>
+      <div class="topic-row">
+        <span class="ico"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0A0A0B" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8"/><path d="M3 21h18"/></svg></span>
+        <h3>Evaluating updates</h3>
+        <p>Benchmarks and protocols over sequences of updates; privacy and regulatory requirements that updated systems must continue to satisfy.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Dates -->
+<section id="dates" class="section-alt">
+  <div class="wrap section">
+    <div class="head-row" data-reveal>
+      <div class="section-head">
+        <span class="eyebrow">IMPORTANT DATES</span>
+        <h2 class="h2">Timeline</h2>
+      </div>
+      <p class="muted" style="font-size: 15px">Aligned with the IEEE FG 2027 workshop deadlines</p>
+    </div>
+    <div class="date-grid" data-stagger>
+      <div class="date"><span class="k">Paper submission</span><span class="v">11 January 2027</span></div>
+      <div class="date"><span class="k">Paper notification</span><span class="v">12 February 2027</span><span class="s">Review period 12 Jan – 5 Feb</span></div>
+      <div class="date"><span class="k">Camera-ready</span><span class="v">26 February 2027</span><span class="s">Author registration same day</span></div>
+      <div class="date is-main"><span class="k">Workshop · Marrakesh</span><span class="v">26 or 30 April 2027</span><span class="s">Exact day to be confirmed</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- Submission -->
+<section id="submission">
+  <div class="wrap section">
+    <div class="section-head" data-reveal>
+      <span class="eyebrow">SUBMISSION</span>
+      <h2 class="h2">How to submit</h2>
+      <p class="lead">Papers are submitted through Microsoft CMT using the FG IEEE conference template.</p>
+    </div>
+    <div class="cards-3" data-stagger>
+      <article class="card">
+        <span class="num">LONG PAPER</span>
+        <h3>Up to 8 pages</h3>
+        <p>Excluding references. Archival: published in IEEE Xplore with the FG 2027 workshop proceedings.</p>
+      </article>
+      <article class="card">
+        <span class="num">SHORT PAPER</span>
+        <h3>4 pages + 1 page of references</h3>
+        <p>Archival: published in IEEE Xplore with the FG 2027 workshop proceedings.</p>
+      </article>
+      <article class="card">
+        <span class="num">NON-ARCHIVAL</span>
+        <h3>Recently published work</h3>
+        <p>Work recently published at other venues. Checked for fit with the topics, presented as a poster, not included in the proceedings.</p>
+      </article>
+    </div>
+    <div class="cta" data-reveal>
+      <div class="txt">
+        <h2>Submission site</h2>
+        <p>The CMT submission link will be posted here when submissions open. Deadline: 11 January 2027.</p>
+      </div>
+      <div class="btns">
+        <a class="btn btn-primary" href="mailto:niccolo.biondi@unitn.it?subject=LIFE-FG%202027">Ask the organizers</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Review -->
+<section id="review" class="section-alt">
+  <div class="wrap section">
+    <div class="section-head" data-reveal>
+      <span class="eyebrow">REVIEW</span>
+      <h2 class="h2">Double-blind, three reviews per paper</h2>
+    </div>
+    <div class="cards-3" data-stagger>
+      <article class="card">
+        <span class="num">01</span>
+        <h3>Double-blind on CMT</h3>
+        <p>Open call for papers with double-blind review.</p>
+      </article>
+      <article class="card">
+        <span class="num">02</span>
+        <h3>External reviewers</h3>
+        <p>At least three reviews per paper from Program Committee members external to the organizing team. Conflicts of interest are declared in CMT and respected in the assignment.</p>
+      </article>
+      <article class="card">
+        <span class="num">03</span>
+        <h3>Orals and posters</h3>
+        <p>Four accepted papers are presented as orals, the others as posters during the coffee break.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="col">
+      <span class="wordmark"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 32 32" fill="none" stroke-linecap="round"><circle cx="14.5" cy="16.4" r="5.6" stroke="#A1A1AA" stroke-width="1.6" stroke-dasharray="30 5.19" transform="rotate(-60 14.5 16.4)"/><circle cx="15.1" cy="15.7" r="9" stroke="#52525B" stroke-width="1.8" stroke-dasharray="49 7.55" transform="rotate(40 15.1 15.7)"/><circle cx="15.8" cy="14.9" r="12.6" stroke="#0A0A0B" stroke-width="2.2" stroke-dasharray="70 9.17" transform="rotate(150 15.8 14.9)"/><circle cx="14" cy="17" r="2.4" fill="#0A0A0B"/></svg>LIFE<span class="fg">·FG</span>&nbsp;2027</span>
+      <span>Held with IEEE FG 2027 · 26–30 April 2027 · Marrakesh, Morocco</span>
+    </div>
+    <nav class="foot-links" aria-label="Footer">
+      <a href="call-for-papers.html">Call for papers</a>
+      <a href="program.html">Program</a>
+      <a href="organizers.html">Organizers</a>
+      <a class="mail" href="mailto:niccolo.biondi@unitn.it">niccolo.biondi@unitn.it</a>
+    </nav>
+  </div>
+</footer>
+
+</body>
+</html>
