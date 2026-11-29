@@ -307,10 +307,15 @@ h1, h2, h3, p { margin: 0; }
   display: flex; align-items: center; justify-content: center;
 }
 .topic-row h3 { font-size: 19px; font-weight: 600; line-height: 1.35; padding-top: 8px; }
-.topic-row p { font-size: 16px; color: var(--muted); padding-top: 8px; }
+.topic-body { font-size: 16px; color: var(--muted); padding-top: 8px; }
+.qs { margin: 12px 0 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 6px; }
+.qs li { position: relative; padding-left: 18px; font-size: 15px; font-style: italic; color: var(--ink-2); }
+.qs li::before { content: "?"; position: absolute; left: 0; top: 0; font-family: var(--mono); font-style: normal; font-weight: 500; color: var(--accent); }
+.review-list { max-width: 880px; }
+.review-list ul { gap: 12px; font-size: 16px; }
 @media (max-width: 760px) {
   .topic-row { grid-template-columns: 44px minmax(0, 1fr); gap: 4px 16px; }
-  .topic-row p { grid-column: 2; padding-top: 0; }
+  .topic-body { grid-column: 2; padding-top: 0; }
 }
 
 /* Dates */
@@ -502,7 +507,8 @@ a.speaker:hover { color: var(--ink); }
   .date .s { grid-column: 1 / -1; font-size: 13px; }
   .topic-row { padding: 20px 0; }
   .topic-row h3 { font-size: 17px; padding-top: 10px; }
-  .topic-row p { font-size: 15px; }
+  .topic-body { font-size: 15px; }
+  .qs li { font-size: 14px; }
   .cta { padding: 28px 22px; border-radius: 18px; gap: 20px; }
   .cta .txt { flex-basis: auto; }
   .cta .btns { width: 100%; }
