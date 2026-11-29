@@ -313,6 +313,8 @@ h1, h2, h3, p { margin: 0; }
 .qs li::before { content: "?"; position: absolute; left: 0; top: 0; font-family: var(--mono); font-style: normal; font-weight: 500; color: var(--accent); }
 .review-list { max-width: 880px; }
 .review-list ul { gap: 12px; font-size: 16px; }
+.review-list a { color: var(--accent); text-underline-offset: 3px; }
+.review-list a:hover { color: var(--accent-ink); }
 @media (max-width: 760px) {
   .topic-row { grid-template-columns: 44px minmax(0, 1fr); gap: 4px 16px; }
   .topic-body { grid-column: 2; padding-top: 0; }
