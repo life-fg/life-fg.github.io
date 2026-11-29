@@ -30,6 +30,21 @@
   const demo = document.querySelector('.demo');
   const timeline = document.querySelector('.timeline');
   const slots = timeline ? [...timeline.querySelectorAll('.slot')] : [];
+  // Phone menu.
+  const menuBtn = document.querySelector('.menu-btn');
+  if (header && menuBtn) {
+    const setOpen = (open) => {
+      header.classList.toggle('is-open', open);
+      menuBtn.setAttribute('aria-expanded', String(open));
+      menuBtn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+    };
+    menuBtn.addEventListener('click', () => setOpen(!header.classList.contains('is-open')));
+    header.querySelectorAll('.nav a').forEach((a) => a.addEventListener('click', () => setOpen(false)));
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && header.classList.contains('is-open')) { setOpen(false); menuBtn.focus(); }
+    });
+  }
+
   let ticking = false;
 
   function update() {
