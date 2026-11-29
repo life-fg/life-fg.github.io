@@ -26,7 +26,7 @@
 
   // Scroll-linked effects.
   const header = document.querySelector('.site-header');
-  const dots = document.querySelector('.dots');
+  const dots = document.querySelector('.dots, .skyline');
   const demo = document.querySelector('.demo');
   const timeline = document.querySelector('.timeline');
   const slots = timeline ? [...timeline.querySelectorAll('.slot')] : [];
@@ -49,7 +49,10 @@
     }
     if (reduce) return;
 
-    if (dots) dots.style.transform = `translate3d(0, ${(y * 0.35).toFixed(1)}px, 0)`;
+    if (dots) {
+      const speed = dots.classList.contains('skyline') ? 0.12 : 0.35;
+      dots.style.transform = `translate3d(0, ${(y * speed).toFixed(1)}px, 0)`;
+    }
     if (demo) {
       const r = demo.getBoundingClientRect();
       demo.style.setProperty('--p', clamp(1 - (r.top - vh * 0.18) / (vh * 0.55)).toFixed(3));
